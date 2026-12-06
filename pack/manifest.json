@@ -1,0 +1,88 @@
+{
+  "format": "pe-pack-1",
+  "paket": "indonesia",
+  "versi": "8e3e3c6c2657",
+  "dibuatDari": {
+    "wilayah": {
+      "repo": "cahyadsn/wilayah",
+      "commit": "c2eff0881e3c75b8822f8c84ea9d23affc11aadb",
+      "sha256": "c4c3396d9380d4edee072af1d9dff83573b574d7cd00a6562cf82e200e954031",
+      "lisensi": "MIT (kompilasi); isi: Kepmendagri No. 300.2.2-2430 Tahun 2025"
+    },
+    "batas": {
+      "repo": "wmgeolab/geoBoundaries",
+      "commit": "8ce2700661a28ee944350e2b329bbabb58d2ff83",
+      "sha256": "947cedc058888c0c2b2628071d289956c85fe279adb369dcf1327ce2236a5602",
+      "lisensi": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+      "sumber": "Badan Pusat Statistik (BPS - Statistics Indonesia), World Food Programme, OCHA ROAP",
+      "tahun": "2020"
+    }
+  },
+  "pemeriksaanLuas": {
+    "pembanding": "BIG 2024",
+    "selisihNasionalPersen": 0.401,
+    "selisihProvinsiPersen": {
+      "11": 0.33,
+      "12": -1.25,
+      "13": 0.45,
+      "14": 0.34,
+      "15": 0.28,
+      "16": 0.56,
+      "17": -0.04,
+      "18": 0.44,
+      "19": 0.6,
+      "21": 0.64,
+      "31": -1.5,
+      "32": 0.31,
+      "33": 0.55,
+      "34": 0.49,
+      "35": 0.38,
+      "36": 0.42,
+      "51": 0.51,
+      "52": 0.58,
+      "53": 0.56,
+      "61": 0.59,
+      "62": 0.93,
+      "63": -0.53,
+      "64": -0.08,
+      "65": 0.55,
+      "71": 0.27,
+      "72": -0.1,
+      "73": 0.72,
+      "74": 1.64,
+      "75": 0.5,
+      "76": 0.31,
+      "81": 0.58,
+      "82": 0.53,
+      "91": 2.78,
+      "92": 3.17,
+      "93": 1,
+      "94": -4.13,
+      "95": 3.16,
+      "96": -6.06
+    }
+  },
+  "atribusi": "Batas kab/kota: geoBoundaries IDN ADM2 (sumber BPS, WFP, OCHA ROAP), CC BY 3.0 IGO. Batas provinsi: gabungan batas kab/kota menurut kode Kepmendagri 2025; batas 6 provinsi Papua indikatif.",
+  "ukuranPotongan": 1048576,
+  "totalBytes": 3443679,
+  "files": [
+    {
+      "name": "indonesia.pmtiles",
+      "bytes": 2776292,
+      "sha256": "f9773503305864647586f3999091187cf8f83b5fa50fa6273388b476411d9c1c",
+      "chunks": [
+        "0173889eea3810771c936e4dfdd2e106573451c4dd066e1b76d197d53e02e37b",
+        "df11439969a48fb972f5b1feeda3f65f95bcf7a163b295f9373f002ec26a1001",
+        "44ea3f445861c312cf0c8bf727b31005e42e7d9e18d001e3b888b882fb5bb177"
+      ]
+    },
+    {
+      "name": "wilayah.json.gz",
+      "bytes": 667387,
+      "sha256": "10a86092c06c6f3f7ad4403e1ca5073c4700a0c0900a1e4b50b7854e7c208fc2",
+      "chunks": [
+        "10a86092c06c6f3f7ad4403e1ca5073c4700a0c0900a1e4b50b7854e7c208fc2"
+      ]
+    }
+  ]
+}
