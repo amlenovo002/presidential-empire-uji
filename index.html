@@ -22,9 +22,12 @@
     #build-id { margin-left: auto; }
     main { padding: 16px; display: grid; gap: 16px; max-width: 960px; margin: 0 auto; }
     @media (min-width: 760px) { main { grid-template-columns: 1fr 1fr; } .wide { grid-column: 1 / -1; } }
-    section { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+    /* contain: perubahan teks di satu bagian tidak memicu layout ulang seluruh halaman. */
+    section { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px; contain: layout style; }
     h2 { font-size: 15px; margin: 0 0 12px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
-    #date { font-size: 22px; font-weight: 600; margin-bottom: 12px; }
+    /* Angka selebar tetap: lebar teks jam tidak berubah setiap jam game. */
+    /* contain: strict + tinggi tetap: perubahan jam hanya me-layout elemen ini (audit performa 2B). */
+    #date { font-size: clamp(15px, 4.9vw, 22px); line-height: 1.4; height: 1.4em; font-weight: 600; margin-bottom: 12px; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; contain: strict; }
     .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
     button, select, input { font: inherit; min-height: 44px; border-radius: 10px; border: 1px solid var(--line); background: #213040; color: var(--text); padding: 0 14px; }
     input { flex: 1; min-width: 160px; }
@@ -44,7 +47,7 @@
     #log p { margin: 0 0 6px; font-size: 14px; color: var(--muted); }
     #log p.error { color: var(--danger); }
     .note { color: var(--muted); font-size: 14px; margin: 0; }
-    #map-wrap { position: relative; height: 58vh; min-height: 320px; max-height: 720px; background: #061524; }
+    #map-wrap { position: relative; height: 58vh; min-height: 320px; max-height: 720px; background: #061524; contain: layout style size; }
     #map { position: absolute; inset: 0; }
     #map-status { position: absolute; left: 12px; top: 12px; z-index: 2; background: rgba(15, 23, 32, .85); color: var(--muted); padding: 6px 10px; border-radius: 8px; font-size: 13px; }
     #map-status.error { color: var(--danger); }
@@ -125,7 +128,7 @@
   <main>
     <section>
       <h2>Waktu</h2>
-      <div id="date" aria-live="polite">Belum ada permainan</div>
+      <div id="date">Belum ada permainan</div>
       <div class="row" id="speeds" role="group" aria-label="Kecepatan waktu"></div>
       <p id="save-state" role="status"></p>
     </section>

@@ -1,6 +1,6 @@
 {
   "app": "PRESIDENTIAL EMPIRE",
-  "buildId": "e8c06265cb1a",
+  "buildId": "94b1052db862",
   "channel": "uji",
   "maplibre": "6.21.0",
   "minChrome": 100,
@@ -13,8 +13,8 @@
     "LICENSE-pmtiles.txt": "0371c38f338835f7fc13ed71176f3d92144e22c8b736a31cced57adbbeb647b3",
     "data/countries-50m.geojson": "c3ed978de3909743c525c8bdaed3e0597780da8a5ece1b22e05f471237bde8ae",
     "data/countries-50m.manifest.json": "ee4ce375d53cd4ec067311f610de6fb09b773bc90b59a9c7a2975998bbbd6d30",
-    "index.html": "7400da270bd6b6611fd6a4d6d46a41fe1bfcd942b60f94c81ed0e5d41d6b8360",
-    "main.js": "fba787c46cc14a4647ccbcac9de0d542b6f40f4de1429e8ce47d5b831d15a2bf",
+    "index.html": "4651dcef947d6a50ba4963aa3eb4055b0c7651f9c633626e5890712e65854007",
+    "main.js": "bac7d616fc196cca948b966af80371b5e22005c2c531d2f2f80a4cebce8cea5d",
     "maplibre-gl-worker.mjs": "ca8f8620e73ccfbb761624c9a54773630c7e2cff6ce1d2db52839a801aaddba8",
     "maplibre-gl.css": "a90798a1953017790e590f7e1bd35ff103a8a4263972cb47290b78adf86f8c20",
     "pack/8e3e3c6c2657/indonesia.pmtiles.0000": "0173889eea3810771c936e4dfdd2e106573451c4dd066e1b76d197d53e02e37b",
@@ -23,6 +23,6 @@
     "pack/8e3e3c6c2657/wilayah.json.gz.0000": "10a86092c06c6f3f7ad4403e1ca5073c4700a0c0900a1e4b50b7854e7c208fc2",
     "pack/manifest.json": "9f94cbb3a4658b8400919239452a7a95654be4c6accd352a5b6fa4c249e78cba",
     "sim.worker.js": "a668670cdd1ed8a00009b146684a1216db7828340e30768ca5dfeabec668b723",
-    "sw.js": "3a75cdb9c9100ad1145fffb8c3c8123157cd0555b9eccc90abede2ed48a698dc"
+    "sw.js": "4bc16d0ce0120c60592c84cd0224c9ece8ee76abad04a9a03e41dc7cc686289c"
   }
 }

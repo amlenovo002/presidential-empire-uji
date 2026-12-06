@@ -6,7 +6,7 @@
 // GitHub Pages: max-age=600) tidak memasukkan file versi lama ke cache versi baru,
 // dan respons hanya diambil dari cache versi aktif.
 // Save pemain ada di IndexedDB, bukan di cache ini: pembaruan tidak menyentuh save.
-const VERSION = 'e8c06265cb1a';
+const VERSION = '94b1052db862';
 const ASSETS = ["./","./ATTRIBUTION.md","./LICENSE-fflate.txt","./LICENSE-maplibre-gl.txt","./LICENSE-pmtiles.txt","./build-info.json","./data/countries-50m.geojson","./data/countries-50m.manifest.json","./index.html","./main.js","./maplibre-gl-worker.mjs","./maplibre-gl.css","./sim.worker.js"];
 // Awalan cache per kanal: "pe-assets-" (stabil) atau "pe-uji-assets-" (build uji).
 // Pembersihan cache lama hanya menyentuh awalan kanal sendiri.
